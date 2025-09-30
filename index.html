@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Navbar</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+</head>
+<body>
+
+  <!-- Navbar Start -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-dark shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-white" href="#">CarService</a>
+
+      <!-- Toggler for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar End -->
+
+<!-- Home Section -->
+<section class="home d-flex align-items-center text-center text-light" id="home">
+  <div class="container-fluid">
+    <div class="home-content">
+      <h1 class="display-3 fw-bold ">Drive Smooth, Drive Safe</h1>
+      <p class="lead mt-3">
+        Expert car servicing & repairs to keep your vehicle running at its best.
+      </p>
+      <a href="#services" class="btn btn-warning btn-lg mt-4">Book Service</a>
+    </div>
+  </div>
+</section>
+<!-- car service -->
+ <!-- Services Section -->
+<section id="services" class="py-5 bg-light">
+  <div class="container"> <!-- changed from container-fluid -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-white">Our Services</h2>
+      <p class="text-black">We provide high-quality car care solutions to keep your vehicle safe and running smoothly.</p>
+    </div>
+
+    <div class="row g-4"> <!-- corrected gap class -->
+      <!-- Service 1 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.jBuqQ7KZqsO7dot6Q_xJgQHaE8?pid=Api&P=0&h=220" class="card-img-top" alt="Oil Change">
+          <div class="card-body">
+            <h5 class="card-title">Oil Change</h5>
+            <p class="card-text">Quick oil and filter changes to improve engine performance and life.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://thumbs.dreamstime.com/b/auto-mechanic-works-repairs-car-engine-mechanics-garage-service-man-wrench-workshop-266552221.jpg" class="card-img-top" alt="Engine Repair">
+          <div class="card-body">
+            <h5 class="card-title">Engine Repair</h5>
+            <p class="card-text">Expert diagnostics & repairs to ensure your engine runs smoothly.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://media.assets.sincrod.com/websites/content/cblt-ms-gmps-en-us/about_message/progressive-2.0/848e9a3f79584449b25386d6956edcbf_1109x834.jpg" class="card-img-top" alt="Brake Service">
+          <div class="card-body">
+            <h5 class="card-title">Brake Service</h5>
+            <p class="card-text">Complete brake inspection & repair for your safety on the road.</p>
+          </div>
+        </div>
+      </div>
+
+            <!-- Service 1 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://i.ytimg.com/vi/LI2rd8bXTLk/maxresdefault.jpg" class="card-img-top" alt="Oil Change">
+          <div class="card-body">
+            <h5 class="card-title">Oil Change</h5>
+            <p class="card-text">Quick oil and filter changes to improve engine performance and life.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://img.freepik.com/premium-photo/car-repair-car-service-wheel-spring-brake-system-car-shock-absorber_124507-44537.jpg?w=2000" class="card-img-top" alt="Engine Repair">
+          <div class="card-body">
+            <h5 class="card-title">Engine Repair</h5>
+            <p class="card-text">Expert diagnostics & repairs to ensure your engine runs smoothly.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://m.media-amazon.com/images/I/71gAQr4lrcL._AC_SL1500_.jpg" class="card-img-top" alt="Brake Service">
+          <div class="card-body">
+            <h5 class="card-title">Brake Service</h5>
+            <p class="card-text">Complete brake inspection & repair for your safety on the road.</p>
+          </div>
+        </div>
+      </div>
+            <!-- Service 1 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://c8.alamy.com/comp/2H06W03/exterior-of-car-with-fuel-filler-door-open-opened-fuel-tank-cap-of-a-car-for-filling-gasoline-or-diesel-fuel-into-the-tank-fuel-tank-door-is-open-an-2H06W03.jpg" class="card-img-top" alt="Oil Change">
+          <div class="card-body">
+            <h5 class="card-title">Oil Change</h5>
+            <p class="card-text">Quick oil and filter changes to improve engine performance and life.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.27Adj0ZnE03NFe8BEKIjhAHaE8?pid=Api&P=0&h=220" class="card-img-top" alt="Engine Repair">
+          <div class="card-body">
+            <h5 class="card-title">Engine Repair</h5>
+            <p class="card-text">Expert diagnostics & repairs to ensure your engine runs smoothly.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-md-4">
+        <div class="card service-card h-100 shadow-sm text-center">
+          <img src="https://toppng.com/public/uploads/preview/bmw-i8-bmw-headlight-rear-view-car-11570323309vrmsgd44ed.jpg" class="card-img-top" alt="Brake Service">
+          <div class="card-body">
+            <h5 class="card-title">Brake Service</h5>
+            <p class="card-text">Complete brake inspection & repair for your safety on the road.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- About Us Section -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left: Image -->
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="https://wallpapercave.com/wp/wp8664319.jpg" 
+             alt="About Our Car Service" 
+             class="img-fluid rounded shadow">
+      </div>
+      
+      <!-- Right: Text -->
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-3 text-white">About Us</h2>
+        <p class="text-white">
+          At <strong>AD Car Services</strong>, we’ve been keeping cars safe, reliable, and 
+          road-ready for over 15 years. Our expert team specializes in oil changes, 
+          engine repairs, brake service, and complete diagnostics to keep your 
+          vehicle performing at its best.
+        </p>
+        <p class="text-white">
+          We are committed to providing honest service, transparent pricing, and 
+          top-quality workmanship so you can drive with confidence.
+        </p>
+        
+        <!-- Bullet Points -->
+        <ul class="list-unstyled">
+          <li class="text-white"><i class="bi bi-check-circle-fill text-success me-2"></i> Certified & Experienced Mechanics</li>
+          <li class="text-white"><i class="bi bi-check-circle-fill text-success me-2"></i> Affordable & Transparent Pricing</li>
+          <li class="text-white"><i class="bi bi-check-circle-fill text-success me-2"></i> Latest Tools & Technology</li>
+        </ul>
+        
+        <!-- Button -->
+        <a href="#services" class="btn btn-danger mt-3">Explore Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-white">Contact Us</h2>
+      <p class="text-black">Have questions or need an appointment? Get in touch with us.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Left: Contact Info -->
+      <div class="col-md-5">
+        <div class="p-4 bg-white rounded shadow-sm h-100">
+          <h5 class="fw-bold mb-3">Get in Touch</h5>
+          <p class="text-muted">We're here to help with all your car service needs.</p>
+
+          <ul class="list-unstyled">
+            <li class="mb-3">
+              <i class="bi bi-geo-alt-fill text-danger me-2"></i> 
+              402 Auto Street,gujarat surat, India
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-telephone-fill text-danger me-2"></i> 
+              +91 98765 43210
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-envelope-fill text-danger me-2"></i> 
+              support@cars.com
+            </li>
+          </ul>
+
+          <!-- Social Icons -->
+          <div>
+            <a href="#" class="text-dark me-3"><i class="bi bi-facebook fs-4"></i></a>
+            <a href="#" class="text-dark me-3"><i class="bi bi-instagram fs-4"></i></a>
+            <a href="#" class="text-dark"><i class="bi bi-twitter fs-4"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="col-md-7">
+        <div class="p-4 bg-white rounded shadow-sm">
+          <h5 class="fw-bold mb-3">Send Us a Message</h5>
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Subject">
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-danger w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</html>
